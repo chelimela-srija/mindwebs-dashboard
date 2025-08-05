@@ -1,0 +1,6 @@
+{
+  "projects": [
+    { "id": 1, "title": "E-Voting System", "status": "Completed" },
+    { "id": 2, "title": "Rental App", "status": "In Progress" }
+  ]
+}
